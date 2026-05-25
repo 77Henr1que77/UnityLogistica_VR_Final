@@ -1,13 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
 using Seagull.City_03.Inspector;
-<<<<<<< HEAD
-=======
-
-# if UNITY_EDITOR
-# endif
-
->>>>>>> d076601277006445bd082c77264b08677cf83e12
 using UnityEngine;
 
 namespace Seagull.City_03.SceneProps {
@@ -15,13 +8,8 @@ namespace Seagull.City_03.SceneProps {
     public class String2Rotatable : KiiValuePair<string, Rotatable> {}
     
     public class RotatableObject : MonoBehaviour {
-<<<<<<< HEAD
         public List<String2Rotatable> rotatables = new List<String2Rotatable>();
         private Dictionary<string, Rotatable> rotatableMap = new Dictionary<string, Rotatable>();
-=======
-        public List<String2Rotatable> rotatables = new();
-        private Dictionary<string, Rotatable> rotatableMap = new();
->>>>>>> d076601277006445bd082c77264b08677cf83e12
         
         private void Awake() {
             rotatables.ForEach(rot => rotatableMap[rot.key] = rot.value);

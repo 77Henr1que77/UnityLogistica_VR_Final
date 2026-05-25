@@ -14,13 +14,8 @@ namespace Seagull.City_03.SceneProps {
     public class LightSourceObject : MonoBehaviour {
         public bool isOn;
         
-<<<<<<< HEAD
         public List<String2GlowLight> lights = new List<String2GlowLight>();
         private Dictionary<string, GlowLight> lightMap = new Dictionary<string, GlowLight>();
-=======
-        public List<String2GlowLight> lights = new();
-        private Dictionary<string, GlowLight> lightMap = new();
->>>>>>> d076601277006445bd082c77264b08677cf83e12
         
         [AButton("Turn On")] public UnityEvent onTurnOn;
         [AButton("Turn Off")] public UnityEvent onTurnOff;

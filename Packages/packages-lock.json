@@ -14,16 +14,6 @@
       "dependencies": {},
       "url": "https://packages.unity.com"
     },
-<<<<<<< HEAD
-    "com.unity.google.resonance.audio": {
-      "version": "2.0.0",
-      "depth": 1,
-      "source": "registry",
-      "dependencies": {},
-      "url": "https://packages.unity.com"
-    },
-=======
->>>>>>> d076601277006445bd082c77264b08677cf83e12
     "com.unity.ide.rider": {
       "version": "1.1.4",
       "depth": 0,
@@ -92,18 +82,6 @@
         "com.unity.modules.imgui": "1.0.0"
       }
     },
-<<<<<<< HEAD
-    "com.unity.xr.googlevr.android": {
-      "version": "2.0.0",
-      "depth": 0,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.google.resonance.audio": "2.0.0"
-      },
-      "url": "https://packages.unity.com"
-    },
-=======
->>>>>>> d076601277006445bd082c77264b08677cf83e12
     "com.unity.modules.ai": {
       "version": "1.0.0",
       "depth": 0,

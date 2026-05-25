@@ -17,11 +17,7 @@ namespace Seagull.City_03.SceneProps.Setup {
         public GameObject postProcessVolumePrefab;
         
         [Tooltip("Post Process effect including glowing will only show to these cameras")]
-<<<<<<< HEAD
         public List<Camera> gameCameras = new List<Camera>();
-=======
-        public List<Camera> gameCameras = new();
->>>>>>> d076601277006445bd082c77264b08677cf83e12
         
         [Tooltip("Which layer should Post Processor Volume use")]
         public int postProcessLayer = -1;

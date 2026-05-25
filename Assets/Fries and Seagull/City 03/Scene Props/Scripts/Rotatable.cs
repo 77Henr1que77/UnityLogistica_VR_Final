@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-=======
-
->>>>>>> d076601277006445bd082c77264b08677cf83e12
 # if UNITY_EDITOR
 using UnityEditor;
 # endif
@@ -22,15 +18,11 @@ namespace Seagull.City_03.SceneProps {
         
         // Start is called before the first frame update
         private void Start() {
-<<<<<<< HEAD
             if (startAngle > endAngle) {
                 float temp = endAngle;
                 endAngle = startAngle;
                 startAngle = temp;
             }
-=======
-            if (startAngle > endAngle) (endAngle, startAngle) = (startAngle, endAngle);
->>>>>>> d076601277006445bd082c77264b08677cf83e12
             updateAngle();
         }
 
@@ -54,7 +46,6 @@ namespace Seagull.City_03.SceneProps {
         private void updateAngle() {
             rotation = Mathf.Clamp01(rotation);
             float angle = rotation * (endAngle - startAngle) + startAngle;
-<<<<<<< HEAD
             
             Vector3 axis = Vector3.zero;
             switch (rotationAxis) {
@@ -69,14 +60,6 @@ namespace Seagull.City_03.SceneProps {
                     break;
             }
             
-=======
-            Vector3 axis = rotationAxis switch {
-                Axis.x => Vector3.right,
-                Axis.y => Vector3.up,
-                Axis.z => Vector3.forward,
-                _ => Vector3.zero
-            };
->>>>>>> d076601277006445bd082c77264b08677cf83e12
             transform.localRotation = Quaternion.AngleAxis(angle, axis);
         }
     }
@@ -85,8 +68,4 @@ namespace Seagull.City_03.SceneProps {
     [CustomEditor(typeof(Rotatable))]
     public class RotatableEditor : AnInspector { }
 # endif
-<<<<<<< HEAD
 }
-=======
-}
->>>>>>> d076601277006445bd082c77264b08677cf83e12

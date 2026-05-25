@@ -33,28 +33,16 @@ namespace Seagull.City_03.SceneProps {
         
         [Header("Generation Rules")]
         public int count = 1;
-<<<<<<< HEAD
         private List<GameObject> insts = new List<GameObject>();
         
         public AxisOption randomizeRotationAxis;
         private AxisOption previousRandomizeRotationAxis;
         public float3x2 randomizeRotationRangeXYZ = new float3x2(new float3(0, 0, 0), new float3(0, 0, 0));
-=======
-        private List<GameObject> insts = new();
-        
-        public AxisOption randomizeRotationAxis;
-        private AxisOption previousRandomizeRotationAxis;
-        public float3x2 randomizeRotationRangeXYZ = new(0, 0, 0, 0, 0, 0);
->>>>>>> d076601277006445bd082c77264b08677cf83e12
         private float3x2 previousRandomizeRotationRangeXYZ;
 
         public AxisOption randomizePositionAxis;
         private AxisOption previousRandomizePositionAxis;
-<<<<<<< HEAD
         public float3x2 randomizePositionRangeXYZ = new float3x2(new float3(0, 0, 0), new float3(0, 0, 0));
-=======
-        public float3x2 randomizePositionRangeXYZ = new(0, 0, 0, 0, 0, 0);
->>>>>>> d076601277006445bd082c77264b08677cf83e12
         private float3x2 previousRandomizePositionRangeXYZ;
         
         [Header("Prefab and Root")]
@@ -138,11 +126,7 @@ namespace Seagull.City_03.SceneProps {
             # endif
             
             if (arrayArrangementId == -1) {
-<<<<<<< HEAD
                 if (!PrefabUtility.IsPartOfPrefabAsset(gameObject)) {
-=======
-                if (!PrefabUtility.IsPartOfPrefabAsset(gameObject) && !PrefabStageUtility.GetCurrentPrefabStage()) {
->>>>>>> d076601277006445bd082c77264b08677cf83e12
                     arrayArrangementId = EditorPrefs.GetInt("Fries.UUID", 0);
                     EditorPrefs.SetInt("Fries.UUID", arrayArrangementId + 1);
                 }
@@ -249,11 +233,7 @@ namespace Seagull.City_03.SceneProps {
                 countChanged = true;
                 int diff = insts.Count - count;
                 for (int i = 0; i < diff; i++) {
-<<<<<<< HEAD
                     GameObject inst = insts[insts.Count - 1];
-=======
-                    GameObject inst = insts[^1];
->>>>>>> d076601277006445bd082c77264b08677cf83e12
                     insts.Remove(inst);
                     if (isInEditor) {
                         # if UNITY_EDITOR
@@ -368,8 +348,4 @@ namespace Seagull.City_03.SceneProps {
         }
         # endif
     }
-<<<<<<< HEAD
 }
-=======
-}
->>>>>>> d076601277006445bd082c77264b08677cf83e12
